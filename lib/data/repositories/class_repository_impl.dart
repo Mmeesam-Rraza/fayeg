@@ -1,5 +1,3 @@
-import 'package:sqflite/sqflite.dart';
-
 import '../../domain/entities/class_entity.dart';
 import '../../domain/entities/class_stats.dart';
 import '../../domain/repositories/class_repository.dart';
