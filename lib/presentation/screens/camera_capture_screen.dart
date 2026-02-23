@@ -71,19 +71,19 @@ class _CameraCaptureScreenState extends State<CameraCaptureScreen> {
   @override
   Widget build(BuildContext context) {
     if (_loading) {
-      return const Scaffold(
+      return Scaffold(
         appBar: AppBar(title: Text(AppConstants.appBarTitle)),
         body: Center(child: CircularProgressIndicator()),
       );
     }
     if (_error != null) {
       return Scaffold(
-        appBar: AppBar(title: const Text(AppConstants.appBarTitle)),
+        appBar: AppBar(title: Text(AppConstants.appBarTitle)),
         body: Center(child: Text(_error!)),
       );
     }
     return Scaffold(
-      appBar: AppBar(title: const Text(AppConstants.appBarTitle)),
+      appBar: AppBar(title: Text(AppConstants.appBarTitle)),
       body: Column(
         children: [
           Expanded(
